@@ -1,0 +1,9 @@
+order_status,order_status_group,status_sort_order,is_final_status
+created,in_progress,1,false
+approved,in_progress,2,false
+invoiced,in_progress,3,false
+processing,in_progress,4,false
+shipped,in_transit,5,false
+delivered,delivered,6,true
+canceled,not_fulfilled,7,true
+unavailable,not_fulfilled,8,true

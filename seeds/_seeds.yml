@@ -1,0 +1,16 @@
+seeds:
+  - name: order_status_mapping
+    columns:
+      - name: order_status
+        data_tests:
+          - unique
+          - not_null      
+      - name: order_status_group
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['in_progress', 'in_transit', 'delivered', 'not_fulfilled']
+      - name: is_final_status
+        data_tests:
+          - not_null
