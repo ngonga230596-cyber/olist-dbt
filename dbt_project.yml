@@ -32,6 +32,14 @@ models:
     # staging: 1 model/ 1 bảng nguồn, tạo dạng view
     staging:
       +materialized: view
+
+    # intermediate: join/aggregate logic shared by marts, view for easy debugging
+    intermediate:
+      +materialized: view
+
+    # marts: fact & dimension tables queried by BI, materialized as table
+    marts:
+      +materialized: table
 ## dbt 1.10+: generic test parameters must be nested under `arguments:`
 flags:
   require_generic_test_arguments_property: true
