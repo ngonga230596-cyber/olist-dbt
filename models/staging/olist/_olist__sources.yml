@@ -1,5 +1,7 @@
 sources:
   - name: olist
+    # dbt-duckdb reads external_location from meta to query the CSV files directly;
+    # {name} is replaced by each table name below  
     meta:
       external_location: "read_csv_auto('data/olist_{name}_dataset.csv')"
     tables:
